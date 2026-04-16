@@ -1,0 +1,8 @@
+{
+  "name": "Autogenesis",
+  "description": "An open-source codebase agent chatbot that takes text, voice, and documents to provide solutions.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
